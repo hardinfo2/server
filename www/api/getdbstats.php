@@ -25,7 +25,9 @@ function show_table_color($q){
 	$i=0;
 	while($i<$q->field_count){
             echo "<td class='tableleft'>";
-	    if($row[0]=="2.3.5") echo "<font color=blue>";//DEV
+	    if($row[0]=="2.3.8") echo "<font color=blue>";//DEV
+	    else if($row[0]=="2.3.7") {if($row[1]%19==0) echo "<font color=green>";  else echo "<font color=black>";}//REL
+	    else if($row[0]=="2.3.6") {if($row[1]%19==0) echo "<font color=green>";  else echo "<font color=black>";}//pre
 	    else if($row[0]=="2.3.4") {if($row[1]%19==0) echo "<font color=green>";  else echo "<font color=black>";}//REL
 	    else if($row[0]=="2.3.3") {if($row[1]%19==0) echo "<font color=green>";  else echo "<font color=black>";}//pre
 	    else if($row[0]=="2.3.1") {if($row[1]%19==0) echo "<font color=green>";  else echo "<font color=black>";}//REL
